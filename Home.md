@@ -4,7 +4,7 @@ Welcome to the ChromiumDev wiki!
 
 #### GN
 
-#### Ubercompositor
+#### Ubercompositor、impl-side-painting
 > Delegated Renderer (AKA Ubercompositor) .
 
 #### Blogs
