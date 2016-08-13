@@ -12,3 +12,4 @@ Welcome to the ChromiumDev wiki!
 2. [yunchao的专栏: HTML5/Chromium/Web, Graphics, Android专注于浏览器内核，尤其是Android平台和ChromeOS平台上绘制相关的性能优化](http://blog.csdn.net/yunchao_he)
 3. [HTML5, WebKit, Chromium @Yongsheng ](http://blog.csdn.net/milado_nju)
 4. [Chromium技术分享](http://blog.csdn.net/hongbomin/article/category/931123)
+5. [人生若只如初见](http://blog.csdn.net/xingtian713/article/category/565723)
