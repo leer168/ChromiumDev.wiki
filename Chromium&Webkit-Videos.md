@@ -8,3 +8,5 @@
 4. [Rendering in WebKit](https://www.youtube.com/watch?v=RVnARGhhs9w)
 
 5. [Compositing in Blink and WebKit](https://www.youtube.com/watch?v=Lpk1dYdo62o)
+
+6. [How Chrome's Blink Renders the Web](https://www.youtube.com/watch?v=P8nh7WF9uwA&spfreload=1#t=968.143886)
