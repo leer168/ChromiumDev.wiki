@@ -11,4 +11,4 @@
 
 6. [How Chrome's Blink Renders the Web](https://www.youtube.com/watch?v=P8nh7WF9uwA&spfreload=1#t=968.143886)
 
-7.[WebKit Rendering: Overview for HTML5 Developers](https://www.youtube.com/watch?v=CE12cBoalIc&spfreload=1&spfreload=1#t=19.672969)
+7. [WebKit Rendering: Overview for HTML5 Developers](https://www.youtube.com/watch?v=CE12cBoalIc&spfreload=1&spfreload=1#t=19.672969)
