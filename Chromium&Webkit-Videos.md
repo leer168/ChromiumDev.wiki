@@ -13,3 +13,15 @@
 
 7. [WebKit Rendering: Overview for HTML5 Developers](https://www.youtube.com/watch?v=CE12cBoalIc&spfreload=1&spfreload=1#t=19.672969)
 8. [Blink Questions Answered](https://www.youtube.com/watch?v=TlJob8K_OwE)
+
+
+Collected:
+1. https://www.youtube.com/watch?v=NHGqsqyRJRs
+2. https://www.youtube.com/watch?v=eJZ8SdU9zII
+3. https://www.youtube.com/watch?v=SdMxGNkZqnU
+4. https://www.youtube.com/watch?v=4uQMl7mFB6g
+5. https://www.youtube.com/watch?v=VMVj_jR75vE
+6. https://www.youtube.com/watch?v=x6qe_kVaBpg
+7. https://www.youtube.com/watch?v=6hIEqUhZ1A4
+8. https://www.youtube.com/watch?v=20fGtfnxJuo
+
