@@ -1,0 +1,3 @@
+https://developer.chrome.com/devtools/docs/debugger-protocol
+
+https://code.visualstudio.com/blogs/2016/02/23/introducing-chrome-debugger-for-vs-code
